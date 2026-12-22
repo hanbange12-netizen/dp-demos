@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F1EFE6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121A18" media="(prefers-color-scheme: dark)">
+<meta name="description" content="경기 수원 화성행궁 권역 북수동 일식당 스미미 — 고등어 오차즈케, 참돔 오차즈케, 숯불 연어구이 정식. 오시는 길과 연락처 안내.">
+<title>스미미 · 수원 북수동</title>
+<!--
+  ═══════════════════════════════════════════════════════════════════════
+  스미미 · 수원 북수동 — 원페이지 무료 홍보 시안 (드림파트너스)
+  ───────────────────────────────────────────────────────────────────────
+  own-look · 스미미 (smimi)
+    바탕은 한지처럼 잿빛 도는 미색(#F1EFE6), 글자는 먹빛 청록(#1F2A28),
+    포인트는 청자빛 초록(#2E6158)과 놋빛 금(#A9834C).
+    사진 위에 오차즈케 한 상을 엽서처럼 얹고, 메뉴는 점선 리더와 이중 테두리의
+    종이 카드, 길 안내는 노선도처럼 점선으로 잇는 한 줄 동선.
+    다크 모드는 연못가 저녁의 짙은 청록 바탕(#121A18)으로 뒤집힌다.
+    글꼴: 제목 Hahmlet · 영문 로고 Bodoni Moda · 본문 Pretendard.
+  이미지: 같은 폴더의 smimi_promo.png — 실제 매장 사진이 아닌 가상 시안 이미지(예시)입니다.
+  외부 CDN·스크립트·웹폰트 없음. 모든 에셋은 이 폴더 안 상대경로입니다.
+  ═══════════════════════════════════════════════════════════════════════
+-->
+<style>
+:root{
+  color-scheme:light dark;
+  --paper:#F1EFE6;
+  --paper-2:#E5E1D3;
+  --card:#FAF8F1;
+  --ink:#1F2A28;
+  --ink-soft:#50605C;
+  --walnut:#223B3A;
+  --line:rgba(34,59,58,.24);
+  --accent:#2E6158;
+  --gold:#A9834C;
+  --credit-bg:#1C2C2A;
+  --credit-ink:#EFF1E8;
+  --shadow:0 18px 40px -24px rgba(28,44,42,.45);
+  --gutter:22px;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --paper:#121A18;
+    --paper-2:#18231F;
+    --card:#1A2522;
+    --ink:#EDF0E6;
+    --ink-soft:#B5C2BA;
+    --walnut:#0B1211;
+    --line:rgba(237,240,230,.2);
+    --accent:#7FB8A8;
+    --gold:#C9A46A;
+    --credit-bg:#0B1211;
+    --credit-ink:#E3E8DC;
+    --shadow:0 18px 40px -24px rgba(0,0,0,.8);
+  }
+}
+*,*::before,*::after{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;overflow-x:clip;}
+body{
+  margin:0;
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  background-color:var(--paper);
+  background-image:
+    repeating-linear-gradient(0deg, rgba(46,97,88,.028) 0 1px, transparent 1px 4px),
+    radial-gradient(1100px 560px at 50% -8%, rgba(169,131,76,.14), transparent 62%);
+  color:var(--ink);
+  font-family:Pretendard, system-ui, -apple-system, 'Malgun Gothic', sans-serif;
+  font-size:16px;
+  line-height:1.6;
+  word-break:keep-all;
+  overflow-wrap:break-word;
+  font-variant-numeric:tabular-nums;
+  -webkit-font-smoothing:antialiased;
+}
+@media (prefers-color-scheme: dark){
+  body{
+    background-image:
+      repeating-linear-gradient(0deg, rgba(230,240,230,.02) 0 1px, transparent 1px 4px),
+      radial-gradient(900px 480px at 50% 0%, rgba(127,184,168,.08), transparent 62%);
+  }
+}
+img{max-width:100%;}
+a{color:inherit;}
+
+main{flex:1 0 auto;width:100%;}
+.sheet{width:100%;max-width:1060px;margin:0 auto;}
+
+/* ── ① 히어로 ─────────────────────────────────────────────────────────── */
+.hero{display:flex;flex-direction:column;}
+.hero-photo{position:relative;margin:0;overflow:hidden;background:#0e1413;}
+.hero-photo img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 58%;}
+.photo-badge{
+  position:absolute;right:12px;bottom:12px;
+  padding:4px 9px;border-radius:999px;
+  background:rgba(14,20,19,.62);color:#EFF1E8;
+  font-size:11.5px;line-height:1.4;letter-spacing:.02em;
+  backdrop-filter:blur(4px);
+}
+.hero-copy{padding:24px var(--gutter) 4px;}
+.hero-place{margin:0 0 10px;font-size:14.5px;font-weight:600;letter-spacing:.01em;color:var(--accent);}
+.hero-title{margin:0;display:flex;align-items:baseline;flex-wrap:wrap;gap:0 14px;font-weight:700;}
+.hero-title .ko{font-family:Hahmlet, 'Nanum Myeongjo', Georgia, serif;font-size:clamp(46px, 13vw, 64px);line-height:1.05;letter-spacing:-.02em;}
+.hero-title .en{font-family:'Bodoni Moda', Didot, Georgia, serif;font-style:italic;font-weight:500;font-size:clamp(29px, 8vw, 42px);line-height:1.05;color:var(--accent);}
+.hero-line{margin:14px 0 0;font-family:Hahmlet, 'Nanum Myeongjo', Georgia, serif;font-weight:500;font-size:19px;line-height:1.62;color:var(--ink);}
+.hero-open{margin:14px 0 0;display:flex;align-items:baseline;gap:8px;font-size:14px;font-weight:600;color:var(--ink-soft);}
+.hero-open::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent);flex:none;transform:translateY(-1px);}
+
+/* ── 본문 두 단 ───────────────────────────────────────────────────────── */
+.content{display:grid;gap:32px;padding:26px var(--gutter) 0;}
+.content>*{min-width:0;}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:2px 12px;margin:0 0 12px;}
+.sec-head h2{margin:0;font-family:Hahmlet, 'Nanum Myeongjo', Georgia, serif;font-weight:700;font-size:24px;line-height:1.3;letter-spacing:-.01em;}
+.sec-head .en{font-family:'Bodoni Moda', Didot, Georgia, serif;font-style:italic;font-size:15px;color:var(--ink-soft);white-space:nowrap;}
+
+/* ── ② 대표 메뉴 ──────────────────────────────────────────────────────── */
+.menu-card{
+  position:relative;
+  background:var(--card);
+  border:1.5px solid var(--walnut);
+  border-radius:10px;
+  padding:22px 20px 16px;
+  box-shadow:var(--shadow);
+}
+.menu-card::before{content:"";position:absolute;inset:5px;border:1px solid var(--line);border-radius:6px;pointer-events:none;}
+.menu-list{list-style:none;margin:6px 0 0;padding:0;}
+.menu-row{display:flex;flex-direction:column;gap:3px;padding:15px 2px 13px;border-top:1px dashed var(--line);}
+.menu-row:first-child{border-top:0;padding-top:8px;}
+.menu-line{display:flex;align-items:baseline;flex-wrap:wrap;row-gap:2px;gap:0 10px;width:100%;min-width:0;}
+.menu-no{font-family:'Bodoni Moda', Didot, Georgia, serif;font-size:13px;font-weight:600;line-height:1;color:var(--accent);flex:none;min-width:20px;}
+.menu-line .ko{font-family:Hahmlet, 'Nanum Myeongjo', Georgia, serif;font-weight:600;font-size:22px;line-height:1.3;letter-spacing:-.01em;flex:0 1 auto;min-width:0;}
+.menu-leader{flex:1 1 auto;min-width:14px;border-bottom:1.5px dotted var(--line);transform:translateY(-5px);}
+.menu-price{flex:none;margin-left:auto;font-family:'Bodoni Moda', Didot, Georgia, serif;font-weight:600;font-size:24px;line-height:1;white-space:nowrap;}
+.menu-price .won{font-family:Pretendard, system-ui, sans-serif;font-size:13px;font-weight:600;margin-left:2px;color:var(--ink-soft);}
+.menu-en{padding-left:30px;font-size:12px;line-height:1.25;color:var(--ink-soft);letter-spacing:.02em;}
+.menu-note{margin:12px 2px 0;font-size:12.5px;line-height:1.5;color:var(--ink-soft);text-align:right;}
+@media (max-width:520px){
+  .menu-line .ko{font-size:19px;}
+  .menu-price{font-size:21px;}
+  .menu-no{min-width:18px;}
+}
+
+/* ── ③ 오시는 길 · 영업 안내 ───────────────────────────────────────────── */
+.visit{display:flex;flex-direction:column;}
+.visit-card{
+  background:var(--card);
+  border:1.5px solid var(--line);
+  border-radius:10px;
+  padding:4px 18px 2px;
+  box-shadow:var(--shadow);
+}
+.route{display:grid;grid-template-columns:auto minmax(36px,1fr) auto;align-items:center;gap:8px;padding:16px 2px 15px;border-bottom:1px dashed var(--line);}
+.stop{display:flex;align-items:center;gap:7px;min-width:0;}
+.stop-dot{width:11px;height:11px;border-radius:50%;border:2.5px solid var(--ink-soft);background:var(--card);flex:none;}
+.stop.end .stop-dot{border-color:var(--accent);background:var(--accent);box-shadow:0 0 0 4px rgba(46,97,88,.16);}
+.stop-label{display:flex;flex-direction:column;line-height:1.25;font-size:14px;font-weight:700;}
+.stop-label small{font-size:12px;font-weight:500;color:var(--ink-soft);}
+.path{position:relative;display:flex;justify-content:center;align-items:center;min-width:0;height:22px;}
+.path::before{content:"";position:absolute;left:0;right:0;top:50%;border-top:2px dotted var(--line);}
+.path span{position:relative;background:var(--card);padding:0 8px;font-size:12px;font-weight:600;color:var(--ink-soft);white-space:nowrap;}
+.info-list{margin:0;padding:0;}
+.info-item{padding:15px 2px 14px;border-top:1px dashed var(--line);}
+.info-item:first-child{border-top:0;}
+.info-item dt{margin:0 0 4px;font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.02em;}
+.info-item dd{margin:0;font-size:16.5px;line-height:1.6;}
+.info-item dd.addr{font-weight:700;font-size:18px;line-height:1.5;}
+.info-item .sub{margin-top:4px;font-size:14.5px;color:var(--ink-soft);}
+.info-item .landmark{margin-top:6px;display:flex;align-items:flex-start;gap:6px;font-size:14.5px;color:var(--ink-soft);}
+.info-item .landmark svg{width:16px;height:16px;flex:none;margin-top:4px;color:var(--accent);}
+
+.actions{display:grid;gap:10px;margin-top:12px;}
+.actions-row{display:grid;grid-template-columns:1fr;gap:10px;}
+@media (min-width:520px){.actions-row{grid-template-columns:1fr 1fr;}}
+.btn{
+  display:flex;align-items:center;gap:11px;
+  min-height:52px;padding:10px 15px;
+  border-radius:12px;border:1.5px solid var(--walnut);
+  background:var(--card);color:var(--ink);
+  font-family:inherit;font-size:15px;font-weight:700;line-height:1.3;
+  text-decoration:none;
+  transition:transform .08s ease, filter .12s ease;
+}
+.btn:active{transform:translateY(1px) scale(.995);filter:brightness(.95);}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.btn .ico{width:21px;height:21px;flex:none;}
+.btn .txt{display:flex;flex-direction:column;min-width:0;}
+.btn small{font-size:12.5px;font-weight:500;color:var(--ink-soft);letter-spacing:.01em;overflow-wrap:anywhere;}
+.btn-primary{background:var(--walnut);border-color:var(--walnut);color:var(--credit-ink);}
+.btn-primary small{color:rgba(239,241,232,.8);}
+.btn-primary .ico{color:var(--credit-ink);}
+@media (hover:hover){
+  .btn:hover{filter:brightness(1.03);}
+  .btn-primary:hover{filter:brightness(1.12);}
+}
+
+/* ── ④ 크레딧 배너 ────────────────────────────────────────────────────── */
+.credit{margin-top:36px;background:var(--credit-bg);color:var(--credit-ink);}
+.credit p{
+  max-width:1060px;margin:0 auto;
+  padding:17px var(--gutter) calc(17px + env(safe-area-inset-bottom));
+  font-size:12.5px;line-height:1.6;text-align:center;letter-spacing:.01em;
+  color:var(--credit-ink);opacity:.86;
+}
+
+/* ── 넓은 화면 ────────────────────────────────────────────────────────── */
+@media (min-width:900px){
+  .sheet{padding:34px 30px 0;}
+  .hero{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:52px;align-items:center;}
+  .hero-photo{border-radius:20px;box-shadow:var(--shadow);}
+  .hero-photo img{aspect-ratio:4/5;object-position:center;}
+  .photo-badge{right:16px;bottom:16px;}
+  .hero-copy{padding:0;}
+  .hero-title .ko{font-size:84px;}
+  .hero-title .en{font-size:50px;}
+  .hero-line{font-size:22px;max-width:31ch;}
+  .hero-open{font-size:15px;}
+  .content{grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);gap:38px;padding:46px 0 0;align-items:start;}
+  .credit{margin-top:48px;}
+}
+@media (max-width:350px){
+  .stop-label{font-size:12.5px;}
+  .path span{font-size:11px;padding:0 4px;}
+  .menu-line .ko{font-size:18px;}
+  .menu-price{font-size:20px;}
+}
+</style>
+</head>
+<body>
+<main>
+  <div class="sheet">
+
+    <!-- ══════════ ① 히어로 — 상호 · 한 줄 소개 ══════════ -->
+    <header class="hero">
+      <figure class="hero-photo">
+        <img src="smimi_promo.png" width="895" height="1120" alt="창가 자연광 아래 나무 테이블에 차려진 오차즈케 한 상. 고등어가 올라간 밥그릇과 다시마 육수 주전자, 숯불 연어구이, 절임 반찬이 놓여 있다. (가상 시안 이미지)">
+        <span class="photo-badge">가상 시안 이미지 (예시)</span>
+      </figure>
+      <div class="hero-copy">
+        <p class="hero-place">경기 수원 화성행궁 권역 · 일식당 (오차즈케)</p>
+        <h1 class="hero-title">
+          <span class="ko">스미미</span><span class="en">smimi</span>
+        </h1>
+        <p class="hero-line">수원 화성행궁 권역 북수동 1층, 고등어·참돔 오차즈케와 숯불 연어구이를 내는 작은 일식당.</p>
+        <p class="hero-open">2026년 11월, 북수동에 새로 문을 열었습니다.</p>
+      </div>
+    </header>
+
+    <div class="content">
+
+      <!-- ══════════ ② 대표 메뉴 — 공개 정보 기준 ══════════ -->
+      <section class="menu" aria-labelledby="menu-title">
+        <div class="sec-head">
+          <h2 id="menu-title">대표 메뉴</h2>
+          <span class="en">smimi menu</span>
+        </div>
+        <div class="menu-card">
+          <ul class="menu-list">
+            <li class="menu-row">
+              <span class="menu-line"><span class="menu-no">01</span><span class="ko">고등어 오차즈케</span><span class="menu-leader" aria-hidden="true"></span><span class="menu-price">15,000<span class="won">원</span></span></span>
+              <span class="menu-en">Mackerel Ochazuke</span>
+            </li>
+            <li class="menu-row">
+              <span class="menu-line"><span class="menu-no">02</span><span class="ko">참돔 오차즈케</span><span class="menu-leader" aria-hidden="true"></span><span class="menu-price">21,000<span class="won">원</span></span></span>
+              <span class="menu-en">Sea Bream Ochazuke</span>
+            </li>
+            <li class="menu-row">
+              <span class="menu-line"><span class="menu-no">03</span><span class="ko">숯불 연어구이 정식</span><span class="menu-leader" aria-hidden="true"></span><span class="menu-price">19,000<span class="won">원</span></span></span>
+              <span class="menu-en">Charcoal-grilled Salmon Set</span>
+            </li>
+          </ul>
+          <p class="menu-note">시안 예시 · 정확한 메뉴/영업시간은 사장님 확인 후 반영</p>
+        </div>
+      </section>
+
+      <!-- ══════════ ③ 오시는 길 · 영업 안내 ══════════ -->
+      <section class="visit" aria-labelledby="visit-title">
+        <div class="sec-head">
+          <h2 id="visit-title">오시는 길 · 영업 안내</h2>
+          <span class="en">visit</span>
+        </div>
+
+        <div class="visit-card">
+          <div class="route" role="img" aria-label="수원 화성행궁 권역에서 북수동 정조로886번길, 스미미 1층">
+            <div class="stop">
+              <span class="stop-dot" aria-hidden="true"></span>
+              <span class="stop-label">수원 화성행궁<small>행궁동 권역</small></span>
+            </div>
+            <div class="path"><span>북수동 정조로886번길</span></div>
+            <div class="stop end">
+              <span class="stop-dot" aria-hidden="true"></span>
+              <span class="stop-label">스미미<small>1층</small></span>
+            </div>
+          </div>
+
+          <dl class="info-list">
+            <div class="info-item">
+              <dt>주소</dt>
+              <dd class="addr">경기도 수원시 팔달구 정조로886번길 15, 1층</dd>
+              <dd class="sub">북수동 · 수원 화성행궁(행궁동) 권역</dd>
+              <dd class="landmark">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>수원 화성행궁(행궁동) 권역, 북수동 정조로886번길 15</span>
+              </dd>
+            </div>
+            <div class="info-item">
+              <dt>영업 안내</dt>
+              <dd>영업시간과 휴무일은 인스타그램(@smimi.kr)과 네이버 플레이스에서 확인해 주세요. 예약은 캐치테이블에서 받습니다.</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="actions">
+          <a class="btn btn-primary" href="tel:0507-1425-9099">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span class="txt">전화 걸기<small>0507-1425-9099</small></span>
+          </a>
+          <div class="actions-row">
+            <a class="btn" href="https://www.instagram.com/smimi.kr" target="_blank" rel="noopener">
+              <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              <span class="txt">인스타그램<small>@smimi.kr</small></span>
+            </a>
+            <a class="btn" href="https://m.place.naver.com/restaurant/3398264591/home" target="_blank" rel="noopener">
+              <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>
+              <span class="txt">네이버 플레이스<small>매장 정보 보기</small></span>
+            </a>
+          </div>
+          <a class="btn" href="https://app.catchtable.co.kr/ct/shop/smimi" target="_blank" rel="noopener">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            <span class="txt">캐치테이블 예약<small>예약 페이지 열기</small></span>
+          </a>
+        </div>
+      </section>
+
+    </div>
+  </div>
+</main>
+
+<!-- ══════════ ④ 크레딧 배너 ══════════ -->
+<footer class="credit">
+  <p>드림파트너스가 수원 북수동 '스미미'의 오픈을 응원하며 무료로 제작한 시안입니다. 사진은 실제 매장 사진이 아닌 가상 시안 이미지(예시)이며, 정확한 메뉴·가격·영업시간은 사장님 확인 후 반영됩니다.</p>
+</footer>
+</body>
+</html>
