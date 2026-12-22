@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F4EADA" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#17100B" media="(prefers-color-scheme: dark)">
+<meta name="description" content="드림파트너스가 신규 개업 음식점을 응원하며 무료로 만든 원페이지 홍보 시안 아카이브.">
+<title>드림파트너스 · 홍보 시안 아카이브</title>
+<style>
+:root{
+  color-scheme:light dark;
+  --paper:#F4EADA;
+  --card:#FBF5EA;
+  --ink:#2A1B11;
+  --ink-soft:#5B4433;
+  --walnut:#3A2618;
+  --line:rgba(58,38,22,.24);
+  --accent:#A8402A;
+  --gold:#B9853B;
+  --shadow:0 18px 40px -24px rgba(42,27,17,.45);
+  --gutter:22px;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --paper:#17100B;
+    --card:#221812;
+    --ink:#F3E6D2;
+    --ink-soft:#CBB69C;
+    --walnut:#0E0906;
+    --line:rgba(243,230,210,.2);
+    --accent:#E58A63;
+    --gold:#D7A75B;
+    --shadow:0 18px 40px -24px rgba(0,0,0,.8);
+  }
+}
+*,*::before,*::after{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;overflow-x:clip;}
+body{
+  margin:0;
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  background-color:var(--paper);
+  background-image:
+    repeating-linear-gradient(0deg, rgba(90,60,30,.028) 0 1px, transparent 1px 4px),
+    radial-gradient(1100px 560px at 50% -8%, rgba(201,154,74,.16), transparent 62%);
+  color:var(--ink);
+  font-family:Pretendard, system-ui, -apple-system, 'Malgun Gothic', sans-serif;
+  font-size:16px;
+  line-height:1.6;
+  word-break:keep-all;
+  overflow-wrap:break-word;
+  -webkit-font-smoothing:antialiased;
+}
+@media (prefers-color-scheme: dark){
+  body{
+    background-image:
+      repeating-linear-gradient(0deg, rgba(255,230,190,.02) 0 1px, transparent 1px 4px),
+      radial-gradient(900px 480px at 50% 0%, rgba(215,167,91,.10), transparent 62%);
+  }
+}
+img{max-width:100%;display:block;}
+a{color:inherit;}
+main{flex:1 0 auto;width:100%;}
+.sheet{width:100%;max-width:760px;margin:0 auto;padding:34px var(--gutter) 0;}
+
+/* 헤더 */
+.masthead{padding:14px 0 26px;border-bottom:1.5px solid var(--walnut);}
+.brand{margin:0 0 18px;font-size:13.5px;font-weight:700;letter-spacing:.14em;color:var(--accent);}
+.masthead h1{margin:0;font-family:Hahmlet, 'Nanum Myeongjo', Georgia, serif;font-weight:700;font-size:clamp(34px, 9vw, 48px);line-height:1.18;letter-spacing:-.02em;}
+.masthead p{margin:14px 0 0;font-size:15.5px;line-height:1.65;color:var(--ink-soft);}
+
+/* 시안 목록 */
+.list-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:30px 0 14px;}
+.list-head h2{margin:0;font-family:Hahmlet, 'Nanum Myeongjo', Georgia, serif;font-weight:700;font-size:22px;letter-spacing:-.01em;}
+.list-head .count{font-size:13px;font-weight:600;color:var(--ink-soft);white-space:nowrap;}
+.demos{list-style:none;margin:0;padding:0;display:grid;gap:18px;}
+.demo{
+  display:grid;
+  grid-template-columns:108px minmax(0,1fr);
+  gap:16px;
+  align-items:center;
+  padding:14px;
+  background:var(--card);
+  border:1.5px solid var(--walnut);
+  border-radius:12px;
+  box-shadow:var(--shadow);
+  text-decoration:none;
+  transition:transform .08s ease, filter .12s ease;
+}
+.demo:active{transform:translateY(1px) scale(.997);filter:brightness(.97);}
+.demo:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+@media (hover:hover){.demo:hover{filter:brightness(1.02);}}
+.demo .thumb{width:108px;aspect-ratio:4/5;border-radius:7px;overflow:hidden;background:#120c08;border:1px solid var(--line);}
+.demo .thumb img{width:100%;height:100%;object-fit:cover;object-position:center 58%;}
+.demo .info{min-width:0;display:flex;flex-direction:column;gap:3px;}
+.demo .place{margin:0;font-size:12.5px;font-weight:700;color:var(--accent);letter-spacing:.01em;}
+.demo .name{margin:0;font-family:Hahmlet, 'Nanum Myeongjo', Georgia, serif;font-weight:700;font-size:24px;line-height:1.25;letter-spacing:-.01em;}
+.demo .name .en{font-family:'Bodoni Moda', Didot, Georgia, serif;font-style:italic;font-weight:500;font-size:18px;color:var(--accent);margin-left:6px;}
+.demo .desc{margin:2px 0 0;font-size:13.5px;line-height:1.5;color:var(--ink-soft);}
+.demo .go{margin-top:6px;font-size:13px;font-weight:700;color:var(--walnut);}
+@media (prefers-color-scheme: dark){.demo .go{color:var(--gold);}}
+@media (min-width:640px){
+  .demo{grid-template-columns:150px minmax(0,1fr);gap:22px;padding:16px;}
+  .demo .thumb{width:150px;}
+}
+
+.note{margin:22px 0 0;font-size:12.5px;line-height:1.6;color:var(--ink-soft);}
+
+/* 크레딧 */
+.credit{margin-top:40px;background:var(--walnut);color:#F3E6D2;}
+.credit p{max-width:760px;margin:0 auto;padding:17px var(--gutter) calc(17px + env(safe-area-inset-bottom));font-size:12.5px;line-height:1.6;text-align:center;letter-spacing:.01em;opacity:.86;}
+</style>
+</head>
+<body>
+<main>
+  <div class="sheet">
+    <header class="masthead">
+      <p class="brand">드림파트너스</p>
+      <h1>홍보 시안 아카이브</h1>
+      <p>드림파트너스가 신규 개업 음식점을 응원하며 무료로 만든 원페이지 홍보 시안을 모아 둔 곳입니다. 매장 이름을 누르면 시안을 볼 수 있습니다.</p>
+    </header>
+
+    <div class="list-head">
+      <h2>시안 목록</h2>
+      <span class="count">1곳</span>
+    </div>
+
+    <ul class="demos">
+      <li>
+        <a class="demo" href="mido-mangwon/">
+          <span class="thumb"><img src="assets/mido-mangwon-thumb.jpg" width="360" height="451" alt="미도(mido) 홍보 시안 표지 — 나무 쟁반 위의 함바그 정식"></span>
+          <span class="info">
+            <span class="place">서울 망원동 · 일본식 빈티지 킷사텐</span>
+            <span class="name">미도<span class="en">mido</span></span>
+            <span class="desc">함바그 정식 · 치킨카츠 · 오므라이스</span>
+            <span class="go">시안 보기 →</span>
+          </span>
+        </a>
+      </li>
+    </ul>
+
+    <p class="note">표시된 매장 정보·메뉴·가격은 시안 제작 시점의 정보이며 달라질 수 있습니다.</p>
+  </div>
+</main>
+
+<footer class="credit">
+  <p>드림파트너스 · 신규 개업 음식점 무료 홍보 시안</p>
+</footer>
+</body>
+</html>
