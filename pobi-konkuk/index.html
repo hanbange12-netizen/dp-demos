@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F4EADA" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#17100B" media="(prefers-color-scheme: dark)">
+<meta name="description" content="서울 건대입구 포비(POBi) — 우리동네 작은 오사카. 철판 오코노미야키와 야키소바, 오타후쿠소스 오사카교 개업코스 수료(2016 · 제850호). 오시는 길과 영업시간 안내.">
+<title>포비(POBi) · 건대입구 — 우리동네 작은 오사카</title>
+<!--
+  ═══════════════════════════════════════════════════════════════════════
+  포비(POBi) · 서울 건대입구 — 원페이지 무료 홍보 페이지 (드림파트너스)
+  ───────────────────────────────────────────────────────────────────────
+  own-look · 포비 (POBi)
+    바탕은 따뜻한 크림 한지(#F4EADA), 글자는 갈색 먹빛(#2A1B11),
+    포인트는 번트 오렌지(#B4501F)와 오타후쿠 소스 레드(#8E2E1E), 골드(#B9853B).
+    검은 철판 위 오코노미야키 실사 사진을 메인으로, 수료증·손글씨 포스터·
+    야키소바·철판 안주 사진을 담은 오사카 철판 이자카야 무드.
+    다크 모드는 짙은 차콜 브라운(#17100B) 바탕으로 뒤집힌다.
+    글꼴: 제목 Hahmlet · 영문 로고 Bodoni Moda · 본문 Pretendard.
+  이미지: 모두 실제 매장 방문 촬영 사진만 사용했습니다.
+  외부 CDN·스크립트·웹폰트 없음. 모든 에셋은 이 폴더 안 상대경로입니다.
+  ═══════════════════════════════════════════════════════════════════════
+-->
+<style>
+:root{
+  color-scheme:light dark;
+  --paper:#F4EADA;
+  --paper-2:#EADCC4;
+  --card:#FBF5EA;
+  --ink:#2A1B11;
+  --ink-soft:#5B4433;
+  --walnut:#3A2618;
+  --line:rgba(58,38,22,.24);
+  --accent:#B4501F;
+  --sauce:#8E2E1E;
+  --gold:#B9853B;
+  --credit-bg:#1E1410;
+  --credit-ink:#F3E6D2;
+  --shadow:0 18px 40px -24px rgba(42,27,17,.5);
+  --gutter:22px;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --paper:#17100B;
+    --paper-2:#21160F;
+    --card:#221812;
+    --ink:#F3E6D2;
+    --ink-soft:#CBB69C;
+    --walnut:#0E0906;
+    --line:rgba(243,230,210,.2);
+    --accent:#E58A63;
+    --sauce:#E0705A;
+    --gold:#D7A75B;
+    --credit-bg:#0E0906;
+    --credit-ink:#E9DDCB;
+    --shadow:0 18px 40px -24px rgba(0,0,0,.8);
+  }
+}
+*,*::before,*::after{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;overflow-x:clip;}
+body{
+  margin:0;
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  background-color:var(--paper);
+  background-image:
+    repeating-linear-gradient(0deg, rgba(90,60,30,.028) 0 1px, transparent 1px 4px),
+    radial-gradient(1100px 560px at 50% -8%, rgba(201,154,74,.16), transparent 62%);
+  color:var(--ink);
+  font-family:Pretendard, system-ui, -apple-system, 'Malgun Gothic', sans-serif;
+  font-size:16px;
+  line-height:1.6;
+  word-break:keep-all;
+  overflow-wrap:break-word;
+  font-variant-numeric:tabular-nums;
+  -webkit-font-smoothing:antialiased;
+}
+@media (prefers-color-scheme: dark){
+  body{
+    background-image:
+      repeating-linear-gradient(0deg, rgba(255,230,190,.02) 0 1px, transparent 1px 4px),
+      radial-gradient(900px 480px at 50% 0%, rgba(229,138,99,.09), transparent 62%);
+  }
+}
+img{max-width:100%;}
+a{color:inherit;}
+
+main{flex:1 0 auto;width:100%;}
+.sheet{width:100%;max-width:1060px;margin:0 auto;}
+
+/* ── ① 히어로 ─────────────────────────────────────────────────────────── */
+.hero{display:flex;flex-direction:column;}
+.hero-photo{position:relative;margin:0;overflow:hidden;background:#0f0a07;}
+.hero-photo img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 58%;}
+.photo-badge{
+  position:absolute;right:12px;bottom:12px;
+  padding:4px 9px;border-radius:999px;
+  background:rgba(15,10,7,.62);color:#F3E6D2;
+  font-size:11.5px;line-height:1.4;letter-spacing:.02em;
+  backdrop-filter:blur(4px);
+}
+.hero-copy{padding:24px var(--gutter) 4px;}
+.hero-place{margin:0 0 10px;font-size:14.5px;font-weight:600;letter-spacing:.01em;color:var(--accent);}
+.hero-title{margin:0;display:flex;align-items:baseline;flex-wrap:wrap;gap:0 14px;font-weight:700;}
+.hero-title .ko{font-family:Hahmlet, 'Nanum Myeongjo', Georgia, serif;font-size:clamp(40px, 11vw, 56px);line-height:1.05;letter-spacing:-.02em;}
+.hero-title .en{font-family:'Bodoni Moda', Didot, Georgia, serif;font-style:italic;font-weight:500;font-size:clamp(27px, 7.5vw, 40px);line-height:1.05;color:var(--accent);}
+.hero-line{margin:14px 0 0;font-family:Hahmlet, 'Nanum Myeongjo', Georgia, serif;font-weight:500;font-size:20px;line-height:1.62;color:var(--ink);}
+.hero-sub{margin:8px 0 0;font-size:15px;line-height:1.65;color:var(--ink-soft);}
+.hero-open{margin:14px 0 0;display:flex;align-items:baseline;gap:8px;font-size:14px;font-weight:600;color:var(--ink-soft);}
+.hero-open::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent);flex:none;transform:translateY(-1px);}
+
+/* ── 본문 ─────────────────────────────────────────────────────────────── */
+.content{display:grid;gap:32px;padding:28px var(--gutter) 0;}
+.content>*{min-width:0;}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:2px 12px;margin:0 0 12px;}
+.sec-head h2{margin:0;font-family:Hahmlet, 'Nanum Myeongjo', Georgia, serif;font-weight:700;font-size:24px;line-height:1.3;letter-spacing:-.01em;}
+.sec-head .en{font-family:'Bodoni Moda', Didot, Georgia, serif;font-style:italic;font-size:15px;color:var(--ink-soft);white-space:nowrap;}
+
+/* ── ② 스토리 ─────────────────────────────────────────────────────────── */
+.story-lead{margin:0 0 14px;font-size:15.5px;line-height:1.7;color:var(--ink);}
+.story-lead strong{font-weight:700;color:var(--accent);}
+.story-grid{display:grid;gap:14px;}
+.story-card{
+  margin:0;display:flex;flex-direction:column;
+  background:var(--card);border:1.5px solid var(--walnut);border-radius:10px;
+  overflow:hidden;box-shadow:var(--shadow);
+}
+.story-card img{display:block;width:100%;height:auto;background:#120c08;}
+.story-card.cert img{aspect-ratio:800/998;object-fit:cover;object-position:center;}
+.story-card.poster img{aspect-ratio:815/595;object-fit:cover;object-position:center;}
+.story-card figcaption{display:flex;flex-direction:column;gap:3px;flex:1;padding:12px 15px 15px;border-top:1px dashed var(--line);}
+.story-card .tag{font-size:11.5px;font-weight:700;letter-spacing:.1em;color:var(--accent);}
+.story-card strong{font-family:Hahmlet, 'Nanum Myeongjo', Georgia, serif;font-weight:600;font-size:17px;line-height:1.4;}
+.story-card span.desc{font-size:13px;line-height:1.55;color:var(--ink-soft);}
+
+/* ── ③ 실제 음식 갤러리 ────────────────────────────────────────────────── */
+.gallery-note{margin:0 0 12px;font-size:13px;line-height:1.5;color:var(--ink-soft);}
+.gallery-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.shot{
+  margin:0;display:flex;flex-direction:column;
+  background:var(--card);border:1.5px solid var(--line);border-radius:10px;
+  overflow:hidden;box-shadow:var(--shadow);
+}
+.shot img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center;background:#120c08;}
+.shot figcaption{display:flex;flex-direction:column;gap:2px;padding:10px 12px 12px;border-top:1px dashed var(--line);}
+.shot strong{font-family:Hahmlet, 'Nanum Myeongjo', Georgia, serif;font-weight:600;font-size:16px;line-height:1.35;}
+.shot span{font-size:12.5px;line-height:1.45;color:var(--ink-soft);}
+
+/* ── ④ 대표 메뉴 ──────────────────────────────────────────────────────── */
+.menu-card{
+  position:relative;
+  background:var(--card);
+  border:1.5px solid var(--walnut);
+  border-radius:10px;
+  padding:22px 20px 16px;
+  box-shadow:var(--shadow);
+}
+.menu-card::before{content:"";position:absolute;inset:5px;border:1px solid var(--line);border-radius:6px;pointer-events:none;}
+.menu-list{list-style:none;margin:6px 0 0;padding:0;}
+.menu-row{display:flex;flex-direction:column;gap:3px;padding:14px 2px 12px;border-top:1px dashed var(--line);}
+.menu-row:first-child{border-top:0;padding-top:8px;}
+.menu-line{display:flex;align-items:baseline;flex-wrap:wrap;row-gap:2px;gap:0 10px;width:100%;min-width:0;}
+.menu-no{font-family:'Bodoni Moda', Didot, Georgia, serif;font-size:13px;font-weight:600;line-height:1;color:var(--accent);flex:none;min-width:20px;}
+.menu-line .ko{font-family:Hahmlet, 'Nanum Myeongjo', Georgia, serif;font-weight:600;font-size:21px;line-height:1.3;letter-spacing:-.01em;flex:0 1 auto;min-width:0;}
+.menu-leader{flex:1 1 auto;min-width:14px;border-bottom:1.5px dotted var(--line);transform:translateY(-5px);}
+.menu-price{flex:none;margin-left:auto;font-family:'Bodoni Moda', Didot, Georgia, serif;font-weight:600;font-size:23px;line-height:1;white-space:nowrap;}
+.menu-price .won{font-family:Pretendard, system-ui, sans-serif;font-size:13px;font-weight:600;margin-left:2px;color:var(--ink-soft);}
+.menu-en{padding-left:30px;font-size:12px;line-height:1.25;color:var(--ink-soft);letter-spacing:.02em;}
+.menu-note{margin:12px 2px 0;font-size:12.5px;line-height:1.5;color:var(--ink-soft);text-align:right;}
+
+/* ── ⑤ 오시는 길 · 영업 안내 ──────────────────────────────────────────── */
+.visit{display:flex;flex-direction:column;}
+.visit-card{
+  background:var(--card);
+  border:1.5px solid var(--line);
+  border-radius:10px;
+  padding:4px 18px 2px;
+  box-shadow:var(--shadow);
+}
+.route{display:grid;grid-template-columns:auto minmax(36px,1fr) auto;align-items:center;gap:8px;padding:16px 2px 15px;border-bottom:1px dashed var(--line);}
+.stop{display:flex;align-items:center;gap:7px;min-width:0;}
+.stop-dot{width:11px;height:11px;border-radius:50%;border:2.5px solid var(--ink-soft);background:var(--card);flex:none;}
+.stop.end .stop-dot{border-color:var(--accent);background:var(--accent);box-shadow:0 0 0 4px rgba(180,80,31,.16);}
+.stop-label{display:flex;flex-direction:column;line-height:1.25;font-size:14px;font-weight:700;}
+.stop-label small{font-size:12px;font-weight:500;color:var(--ink-soft);}
+.path{position:relative;display:flex;justify-content:center;align-items:center;min-width:0;height:22px;}
+.path::before{content:"";position:absolute;left:0;right:0;top:50%;border-top:2px dotted var(--line);}
+.path span{position:relative;background:var(--card);padding:0 8px;font-size:12px;font-weight:600;color:var(--ink-soft);white-space:nowrap;}
+.info-list{margin:0;padding:0;}
+.info-item{padding:15px 2px 14px;border-top:1px dashed var(--line);}
+.info-item:first-child{border-top:0;}
+.info-item dt{margin:0 0 4px;font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.02em;}
+.info-item dd{margin:0;font-size:16.5px;line-height:1.6;}
+.info-item dd.addr{font-weight:700;font-size:18px;line-height:1.5;}
+.info-item .sub{margin-top:4px;font-size:14.5px;color:var(--ink-soft);}
+.info-item .hours{font-weight:700;}
+.info-item .hours span{display:inline-block;min-width:3.4em;font-weight:600;color:var(--ink-soft);}
+.info-item .landmark{margin-top:6px;display:flex;align-items:flex-start;gap:6px;font-size:14.5px;color:var(--ink-soft);}
+.info-item .landmark svg{width:16px;height:16px;flex:none;margin-top:4px;color:var(--accent);}
+
+.actions{display:grid;gap:10px;margin-top:12px;}
+.actions-row{display:grid;grid-template-columns:1fr;gap:10px;}
+@media (min-width:520px){.actions-row{grid-template-columns:1fr 1fr;}}
+.btn{
+  display:flex;align-items:center;gap:11px;
+  min-height:52px;padding:10px 15px;
+  border-radius:12px;border:1.5px solid var(--walnut);
+  background:var(--card);color:var(--ink);
+  font-family:inherit;font-size:15px;font-weight:700;line-height:1.3;
+  text-decoration:none;
+  transition:transform .08s ease, filter .12s ease;
+}
+.btn:active{transform:translateY(1px) scale(.995);filter:brightness(.95);}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.btn .ico{width:21px;height:21px;flex:none;}
+.btn .txt{display:flex;flex-direction:column;min-width:0;}
+.btn small{font-size:12.5px;font-weight:500;color:var(--ink-soft);letter-spacing:.01em;overflow-wrap:anywhere;}
+.btn-primary{background:var(--walnut);border-color:var(--walnut);color:var(--credit-ink);}
+.btn-primary small{color:rgba(243,230,210,.8);}
+.btn-primary .ico{color:var(--credit-ink);}
+@media (hover:hover){
+  .btn:hover{filter:brightness(1.03);}
+  .btn-primary:hover{filter:brightness(1.12);}
+}
+
+/* ── ⑥ 크레딧 배너 ────────────────────────────────────────────────────── */
+.credit{margin-top:36px;background:var(--credit-bg);color:var(--credit-ink);}
+.credit p{
+  max-width:1060px;margin:0 auto;
+  padding:17px var(--gutter) calc(17px + env(safe-area-inset-bottom));
+  font-size:12.5px;line-height:1.6;text-align:center;letter-spacing:.01em;
+  color:var(--credit-ink);opacity:.86;
+}
+
+/* ── 넓은 화면 ────────────────────────────────────────────────────────── */
+@media (min-width:560px){
+  .story-grid{grid-template-columns:1fr 1fr;align-items:stretch;}
+  .gallery-grid{gap:16px;}
+}
+@media (min-width:900px){
+  .sheet{padding:34px 30px 0;}
+  .hero{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:52px;align-items:center;}
+  .hero-photo{border-radius:20px;box-shadow:var(--shadow);}
+  .hero-photo img{aspect-ratio:4/5;object-position:center;}
+  .photo-badge{right:16px;bottom:16px;}
+  .hero-copy{padding:0;}
+  .hero-title .ko{font-size:72px;}
+  .hero-title .en{font-size:48px;}
+  .hero-line{font-size:24px;max-width:31ch;}
+  .hero-sub{font-size:16px;max-width:36ch;}
+  .hero-open{font-size:15px;}
+  .content{grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);gap:38px;padding:46px 0 0;align-items:start;}
+  .story,.gallery{grid-column:1 / -1;}
+  .credit{margin-top:48px;}
+}
+@media (max-width:520px){
+  .menu-line .ko{font-size:18px;}
+  .menu-price{font-size:20px;}
+  .menu-no{min-width:18px;}
+  .route{gap:6px;}
+  .stop-label{font-size:13px;}
+  .stop-label small{font-size:11px;}
+  .path span{font-size:11px;padding:0 4px;}
+  .shot figcaption{padding:9px 10px 10px;}
+  .shot strong{font-size:15px;}
+  .shot span{font-size:12px;}
+}
+@media (max-width:350px){
+  .stop-label{font-size:12.5px;}
+  .path span{font-size:11px;padding:0 4px;}
+  .menu-line .ko{font-size:16.5px;}
+  .menu-price{font-size:18px;}
+  .shot span{font-size:11.5px;}
+}
+</style>
+</head>
+<body>
+<main>
+  <div class="sheet">
+
+    <!-- ══════════ ① 히어로 — 상호 · 한 줄 소개 ══════════ -->
+    <header class="hero">
+      <figure class="hero-photo">
+        <img src="pobi_okonomiyaki.jpg" width="1100" height="1375" alt="검은 철판 위에 마요네즈와 진한 소스로 무늬를 그린 시그니처 오코노미야키. 가운데에 가쓰오부시가 올라가 있고, 옆으로 작은 철판 안주가 보인다. 실제 매장 방문 촬영 사진.">
+        <span class="photo-badge">실제 매장 사진</span>
+      </figure>
+      <div class="hero-copy">
+        <p class="hero-place">서울 건대입구 · 오코노미야키 · 철판 야키소바</p>
+        <h1 class="hero-title">
+          <span class="ko">포비</span><span class="en">POBi</span>
+        </h1>
+        <p class="hero-line">우리동네 작은 오사카.</p>
+        <p class="hero-sub">건대입구 골목, 철판 위에서 구워 내는 오코노미야키와 야키소바 한 접시.</p>
+        <p class="hero-open">오타후쿠소스 오사카교 개업코스 수료 · 2016.04.22 · 제850호</p>
+      </div>
+    </header>
+
+    <div class="content">
+
+      <!-- ══════════ ② 스토리 — 수료증 · 손글씨 포스터 ══════════ -->
+      <section class="story" aria-labelledby="story-title">
+        <div class="sec-head">
+          <h2 id="story-title">포비 이야기</h2>
+          <span class="en">our story</span>
+        </div>
+        <p class="story-lead"><strong>2016년 4월 22일</strong>, 일본 오타후쿠소스(オタフクソース) 오사카교 개업코스를 수료(제850호)했습니다. 매장 벽에는 그날의 수료증과, 손수 써 붙인 <strong>‘우리동네 작은 오사카’</strong> 포스터가 나란히 걸려 있습니다.</p>
+        <div class="story-grid">
+          <figure class="story-card cert">
+            <img src="pobi_certificate.jpg" width="800" height="998" alt="나무 액자에 걸린 오타후쿠소스 오사카교 개업코스 수료증. 2016년 4월 22일, 제850호. 실제 매장 방문 촬영 사진." loading="lazy">
+            <figcaption>
+              <span class="tag">수료증</span>
+              <strong>오타후쿠소스 오사카교 개업코스 수료증</strong>
+              <span class="desc">2016년 4월 22일 · 제850호</span>
+            </figcaption>
+          </figure>
+          <figure class="story-card poster">
+            <img src="pobi_poster.jpg" width="815" height="595" alt="매장 벽에 붙은 ‘우리동네 작은 오사카 포비’ 손글씨 포스터. 오코노미야키 철판과 한 잔의 그림이 함께 그려져 있다. 실제 매장 방문 촬영 사진." loading="lazy">
+            <figcaption>
+              <span class="tag">매장 포스터</span>
+              <strong>“우리동네 작은 오사카”</strong>
+              <span class="desc">오코노미야키 철판과 한 잔의 그림, 그리고 ‘포비’라는 이름. 매장 벽에 붙은 손글씨 한 장입니다.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ══════════ ③ 실제 음식 갤러리 — 야키소바 · 철판 안주 ══════════ -->
+      <section class="gallery" aria-labelledby="gallery-title">
+        <div class="sec-head">
+          <h2 id="gallery-title">실제 음식 사진</h2>
+          <span class="en">from the teppan</span>
+        </div>
+        <p class="gallery-note">아래 사진은 모두 실제 매장 방문 촬영 사진입니다.</p>
+        <div class="gallery-grid">
+          <figure class="shot">
+            <img src="pobi_yakisoba.jpg" width="1100" height="1375" alt="검은 철판 가득 담긴 야키소바. 가운데에 달걀노른자와 파, 붉은 생강절임이 올라가 있다. 실제 매장 방문 촬영 사진." loading="lazy">
+            <figcaption>
+              <strong>야키소바</strong>
+              <span>달걀노른자와 파, 붉은 생강절임을 올린 철판 야키소바</span>
+            </figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="pobi_teppan.jpg" width="1100" height="1375" alt="작은 철판에 구워 낸 돼지고기 안주를 젓가락으로 들어 올린 모습. 테이블 옆에 ‘POBI’ 앞접시와 오타후쿠 소스가 보인다. 실제 매장 방문 촬영 사진." loading="lazy">
+            <figcaption>
+              <strong>철판 안주</strong>
+              <span>돼지고기와 대파를 철판에 구워 낸 안주 · POBI 앞접시와 오타후쿠 소스</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ══════════ ④ 대표 메뉴 — 공개 정보 기준 ══════════ -->
+      <section class="menu" aria-labelledby="menu-title">
+        <div class="sec-head">
+          <h2 id="menu-title">대표 메뉴</h2>
+          <span class="en">pobi menu</span>
+        </div>
+        <div class="menu-card">
+          <ul class="menu-list">
+            <li class="menu-row">
+              <span class="menu-line"><span class="menu-no">01</span><span class="ko">포비 스페셜 오코노미야키</span><span class="menu-leader" aria-hidden="true"></span><span class="menu-price">14,800<span class="won">원</span></span></span>
+              <span class="menu-en">Pobi Special Okonomiyaki</span>
+            </li>
+            <li class="menu-row">
+              <span class="menu-line"><span class="menu-no">02</span><span class="ko">호르몬 야키소바</span><span class="menu-leader" aria-hidden="true"></span><span class="menu-price">14,800<span class="won">원</span></span></span>
+              <span class="menu-en">Horumon Yakisoba</span>
+            </li>
+            <li class="menu-row">
+              <span class="menu-line"><span class="menu-no">03</span><span class="ko">야키소바</span><span class="menu-leader" aria-hidden="true"></span><span class="menu-price">12,000<span class="won">원</span></span></span>
+              <span class="menu-en">Yakisoba</span>
+            </li>
+            <li class="menu-row">
+              <span class="menu-line"><span class="menu-no">04</span><span class="ko">부타타마</span><span class="menu-leader" aria-hidden="true"></span><span class="menu-price">8,800<span class="won">원</span></span></span>
+              <span class="menu-en">Butatama</span>
+            </li>
+            <li class="menu-row">
+              <span class="menu-line"><span class="menu-no">05</span><span class="ko">야키소바빵</span><span class="menu-leader" aria-hidden="true"></span><span class="menu-price">7,000<span class="won">원</span></span></span>
+              <span class="menu-en">Yakisoba Pan</span>
+            </li>
+          </ul>
+          <p class="menu-note">정확한 메뉴·가격·영업시간은 매장(사장님) 확인 후 확정</p>
+        </div>
+      </section>
+
+      <!-- ══════════ ⑤ 오시는 길 · 영업 안내 ══════════ -->
+      <section class="visit" aria-labelledby="visit-title">
+        <div class="sec-head">
+          <h2 id="visit-title">오시는 길 · 영업 안내</h2>
+          <span class="en">visit</span>
+        </div>
+
+        <div class="visit-card">
+          <div class="route" role="img" aria-label="건대입구역 인근 동일로26길 57, 포비 1층">
+            <div class="stop">
+              <span class="stop-dot" aria-hidden="true"></span>
+              <span class="stop-label">건대입구역<small>인근</small></span>
+            </div>
+            <div class="path"><span>동일로26길 57</span></div>
+            <div class="stop end">
+              <span class="stop-dot" aria-hidden="true"></span>
+              <span class="stop-label">포비<small>1층</small></span>
+            </div>
+          </div>
+
+          <dl class="info-list">
+            <div class="info-item">
+              <dt>주소</dt>
+              <dd class="addr">서울특별시 광진구 동일로26길 57, 1층</dd>
+              <dd class="sub">화양동 33-56 · 건대입구역 인근</dd>
+              <dd class="landmark">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>구글 평점 4.3 · 리뷰 210건 (Google Maps 기준)</span>
+              </dd>
+            </div>
+            <div class="info-item">
+              <dt>영업시간</dt>
+              <dd class="hours"><span>월~금</span>16:00~24:00<br><span>토·일</span>12:00~24:00</dd>
+              <dd class="sub">라스트오더와 토요일 오픈 시간은 출처별 차이가 있을 수 있어 방문 전 인스타그램·전화로 확인 권장</dd>
+            </div>
+            <div class="info-item">
+              <dt>전화</dt>
+              <dd>0507-1339-8555</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="actions">
+          <a class="btn btn-primary" href="tel:0507-1339-8555">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span class="txt">전화 걸기<small>0507-1339-8555</small></span>
+          </a>
+          <div class="actions-row">
+            <a class="btn" href="https://www.instagram.com/pobi.okonomiyaki" target="_blank" rel="noopener">
+              <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              <span class="txt">인스타그램<small>@pobi.okonomiyaki</small></span>
+            </a>
+            <a class="btn" href="https://maps.google.com/?cid=3266175227622832729&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" target="_blank" rel="noopener">
+              <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span class="txt">구글 지도<small>평점 4.3 · 리뷰 210건 · Google Maps</small></span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </div>
+</main>
+
+<!-- ══════════ ⑥ 크레딧 배너 ══════════ -->
+<footer class="credit">
+  <p>드림파트너스가 서울 건대입구 ‘포비(POBi)’를 응원하며 무료로 제작한 홍보 페이지입니다. 수록된 사진은 모두 실제 매장 방문 촬영 사진이며, 메뉴·가격·영업시간은 매장 확인 후 확정됩니다.</p>
+</footer>
+</body>
+</html>
