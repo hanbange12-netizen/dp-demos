@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#171A21" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
+<meta name="description" content="서울 성동구 성수동2가 혼술바 초면 — 기네스 생맥주, 딸기 마스카포네 카나페, 훈제연어 허브치즈 카나페. 영업시간과 오시는 길 안내.">
+<title>초면 · 서울 성수동</title>
+<!--
+  ═══════════════════════════════════════════════════════════════════════
+  초면 · 서울 성동 성수동2가 — 원페이지 무료 홍보 시안 (드림파트너스)
+  ───────────────────────────────────────────────────────────────────────
+  own-look · 초면
+    밤을 기본값으로 둔 페이지. 바탕은 밤의 남청색(#171A21), 글자는 크림빛(#F2ECDF), 포인트는 바 램프의 앰버(#E5A757). 카드는 한 톤 밝은 남청색, 대표 버튼은 앰버, 다크 모드는 더 깊은 밤(#0F1116).
+  이미지: 같은 폴더 assets/promo.png — 실제 매장 사진이 아닌 가상 시안 이미지(예시)입니다.
+  외부 CDN·스크립트·웹폰트 없음. 모든 에셋은 이 폴더 안 상대경로입니다.
+  ═══════════════════════════════════════════════════════════════════════
+-->
+<style>
+:root{
+  color-scheme:light dark;
+  --paper:#171A21;
+  --card:#1F232C;
+  --ink:#F2ECDF;
+  --ink-soft:#A9A395;
+  --deep:#0E1015;
+  --line:rgba(242,236,223,.16);
+  --accent:#E5A757;
+  --gold:#E5A757;
+  --credit-bg:#0B0D12;
+  --credit-ink:#E9E2D2;
+  --photo-bg:#0a0b0f;
+  --shadow:0 18px 40px -24px rgba(0,0,0,.7);
+  --bg-line:rgba(255,220,170,.02);
+  --bg-glow:radial-gradient(1000px 520px at 50% -8%, rgba(229,167,87,.16), transparent 62%);
+  --gutter:22px;
+  --radius:14px;
+  --btn-radius:12px;
+  --photo-radius:20px;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --paper:#0F1116;
+    --card:#161923;
+    --ink:#EFE9DC;
+    --ink-soft:#9C978B;
+    --deep:#08090C;
+    --line:rgba(239,233,220,.15);
+    --accent:#E8B36B;
+    --gold:#E8B36B;
+    --credit-bg:#08090C;
+    --credit-ink:#E6DFCF;
+    --photo-bg:#0c0907;
+    --shadow:0 18px 40px -24px rgba(0,0,0,.85);
+    --bg-line:rgba(255,220,170,.015);
+    --bg-glow:radial-gradient(900px 480px at 50% 0%, rgba(232,179,107,.10), transparent 62%);
+  }
+}
+
+*,*::before,*::after{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;overflow-x:clip;}
+body{
+  margin:0;
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  background-color:var(--paper);
+  background-image:
+    repeating-linear-gradient(0deg, var(--bg-line) 0 1px, transparent 1px 4px),
+    var(--bg-glow);
+  color:var(--ink);
+  font-family:Pretendard, system-ui, -apple-system, 'Malgun Gothic', sans-serif;
+  font-size:16px;
+  line-height:1.6;
+  word-break:keep-all;
+  overflow-wrap:break-word;
+  font-variant-numeric:tabular-nums;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;}
+a{color:inherit;}
+main{flex:1 0 auto;width:100%;}
+.sheet{width:100%;max-width:1060px;margin:0 auto;}
+
+/* ── ① 히어로 ─────────────────────────────────────────────────────────── */
+.hero{display:flex;flex-direction:column;}
+.hero-photo{position:relative;margin:0;overflow:hidden;background:var(--photo-bg);}
+.hero-photo img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 58%;}
+.photo-badge{
+  position:absolute;right:12px;bottom:12px;
+  padding:4px 9px;border-radius:999px;
+  background:rgba(18,14,10,.62);color:#F3E6D2;
+  font-size:11.5px;line-height:1.4;letter-spacing:.02em;
+  backdrop-filter:blur(4px);
+}
+.hero-copy{padding:24px var(--gutter) 4px;}
+.hero-kicker{margin:0 0 8px;font-size:11.5px;font-weight:700;letter-spacing:.18em;color:var(--gold);}
+.hero-place{margin:0 0 10px;font-size:14.5px;font-weight:600;letter-spacing:.01em;color:var(--accent);}
+.hero-title{margin:0;display:flex;align-items:baseline;flex-wrap:wrap;gap:0 14px;font-weight:700;}
+.hero-title .ko{font-family:Hahmlet, 'Nanum Myeongjo', Georgia, serif;font-size:clamp(42px, 12vw, 62px);line-height:1.08;letter-spacing:-.02em;}
+.hero-title .en{font-family:'Bodoni Moda', Didot, Georgia, serif;font-style:italic;font-weight:500;font-size:clamp(27px, 7.5vw, 40px);line-height:1.05;color:var(--accent);}
+.hero-line{margin:14px 0 0;font-family:Hahmlet, 'Nanum Myeongjo', Georgia, serif;font-weight:500;font-size:19px;line-height:1.62;color:var(--ink);}
+.hero-open{margin:14px 0 0;display:flex;align-items:baseline;gap:8px;font-size:14px;font-weight:600;color:var(--ink-soft);}
+.hero-open::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent);flex:none;transform:translateY(-1px);}
+
+/* ── 본문 두 단 ───────────────────────────────────────────────────────── */
+.content{display:grid;gap:32px;padding:26px var(--gutter) 0;}
+.content>*{min-width:0;}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:2px 12px;margin:0 0 12px;}
+.sec-head h2{margin:0;font-family:Hahmlet, 'Nanum Myeongjo', Georgia, serif;font-weight:700;font-size:24px;line-height:1.3;letter-spacing:-.01em;}
+.sec-head .en{font-family:'Bodoni Moda', Didot, Georgia, serif;font-style:italic;font-size:15px;color:var(--ink-soft);white-space:nowrap;}
+
+/* ── ② 대표 메뉴 ──────────────────────────────────────────────────────── */
+.menu-card{
+  position:relative;
+  background:var(--card);
+  border:1.5px solid var(--deep);
+  border-radius:var(--radius);
+  padding:22px 20px 16px;
+  box-shadow:var(--shadow);
+}
+.menu-card.double::before{content:"";position:absolute;inset:5px;border:1px solid var(--line);border-radius:max(2px, calc(var(--radius) - 4px));pointer-events:none;}
+.menu-list{list-style:none;margin:6px 0 0;padding:0;}
+.menu-row{display:flex;flex-direction:column;gap:3px;padding:15px 2px 13px;border-top:1px dashed var(--line);}
+.menu-row:first-child{border-top:0;padding-top:8px;}
+.menu-line{display:flex;align-items:baseline;gap:10px;width:100%;min-width:0;}
+.menu-no{font-family:'Bodoni Moda', Didot, Georgia, serif;font-size:13px;font-weight:600;line-height:1;color:var(--accent);flex:none;min-width:20px;}
+.menu-line .ko{font-family:Hahmlet, 'Nanum Myeongjo', Georgia, serif;font-weight:600;font-size:22px;line-height:1.3;letter-spacing:-.01em;flex:none;}
+.menu-leader{flex:1 1 auto;min-width:14px;border-bottom:1.5px dotted var(--line);transform:translateY(-5px);}
+.menu-price{flex:none;font-family:'Bodoni Moda', Didot, Georgia, serif;font-weight:600;font-size:24px;line-height:1;white-space:nowrap;}
+.menu-price .won{font-family:Pretendard, system-ui, sans-serif;font-size:13px;font-weight:600;margin-left:2px;color:var(--ink-soft);}
+.menu-price.range{font-size:19px;}
+.menu-price.ask{font-family:Pretendard, system-ui, sans-serif;font-size:13px;font-weight:700;color:var(--accent);border:1px solid var(--line);border-radius:999px;padding:4px 10px;line-height:1.2;}
+.menu-en{padding-left:30px;font-size:12px;line-height:1.25;color:var(--ink-soft);letter-spacing:.02em;}
+.menu-note{margin:12px 2px 0;font-size:12.5px;line-height:1.5;color:var(--ink-soft);text-align:right;}
+
+/* ── ③ 오시는 길 · 영업 안내 ───────────────────────────────────────────── */
+.visit{display:flex;flex-direction:column;}
+.visit-card{
+  background:var(--card);
+  border:1.5px solid var(--line);
+  border-radius:var(--radius);
+  padding:4px 18px 2px;
+  box-shadow:var(--shadow);
+}
+.visit-lead{padding:16px 2px 14px;border-bottom:1px dashed var(--line);}
+.visit-kicker{display:block;font-family:'Bodoni Moda', Didot, Georgia, serif;font-style:italic;font-size:13px;color:var(--ink-soft);letter-spacing:.02em;}
+.visit-hours{margin:3px 0 0;font-family:Hahmlet, 'Nanum Myeongjo', Georgia, serif;font-weight:700;font-size:21px;line-height:1.4;letter-spacing:-.01em;}
+.visit-hours small{font-family:Pretendard, system-ui, sans-serif;font-weight:600;font-size:13.5px;color:var(--ink-soft);margin-left:5px;letter-spacing:0;}
+.visit-off{margin:4px 0 0;font-size:14px;font-weight:600;color:var(--accent);}
+.info-list{margin:0;padding:0;}
+.info-item{padding:15px 2px 14px;border-top:1px dashed var(--line);}
+.info-item:first-child{border-top:0;}
+.info-item dt{margin:0 0 4px;font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.02em;}
+.info-item dd{margin:0;font-size:16.5px;line-height:1.6;}
+.info-item dd.addr{font-weight:700;font-size:18px;line-height:1.5;}
+.info-item dd.tel{font-weight:700;font-size:17.5px;letter-spacing:.01em;}
+.info-item .sub{margin-top:4px;font-size:14.5px;color:var(--ink-soft);}
+.info-item .landmark{margin-top:6px;display:flex;align-items:flex-start;gap:6px;font-size:14.5px;color:var(--ink-soft);}
+.info-item .landmark svg{width:16px;height:16px;flex:none;margin-top:4px;color:var(--accent);}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px;}
+.chip{padding:4px 10px;border:1px solid var(--line);border-radius:999px;font-size:12.5px;font-weight:600;color:var(--ink-soft);line-height:1.5;}
+
+.actions{display:grid;gap:10px;margin-top:12px;}
+.actions-row{display:grid;grid-template-columns:1fr;gap:10px;}
+@media (min-width:520px){.actions-row{grid-template-columns:1fr 1fr;}}
+.btn{
+  display:flex;align-items:center;gap:11px;
+  min-height:52px;padding:10px 15px;
+  border-radius:var(--btn-radius);border:1.5px solid var(--deep);
+  background:var(--card);color:var(--ink);
+  font-family:inherit;font-size:15px;font-weight:700;line-height:1.3;
+  text-decoration:none;
+  transition:transform .08s ease, filter .12s ease;
+}
+.btn:active{transform:translateY(1px) scale(.995);filter:brightness(.95);}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.btn .ico{width:21px;height:21px;flex:none;}
+.btn .txt{display:flex;flex-direction:column;min-width:0;}
+.btn small{font-size:12.5px;font-weight:500;color:var(--ink-soft);letter-spacing:.01em;overflow-wrap:anywhere;}
+.btn-primary{background:var(--deep);border-color:var(--deep);color:var(--credit-ink);}
+.btn-primary small{color:rgba(243,230,210,.8);}
+.btn-primary .ico{color:var(--credit-ink);}
+@media (hover:hover){
+  .btn:hover{filter:brightness(1.03);}
+  .btn-primary:hover{filter:brightness(1.12);}
+}
+
+/* ── ④ 크레딧 배너 ────────────────────────────────────────────────────── */
+.credit{margin-top:36px;background:var(--credit-bg);color:var(--credit-ink);}
+.credit p{
+  max-width:1060px;margin:0 auto;
+  padding:17px var(--gutter) calc(17px + env(safe-area-inset-bottom));
+  font-size:12.5px;line-height:1.6;text-align:center;letter-spacing:.01em;
+  color:var(--credit-ink);opacity:.86;
+}
+
+/* ── 넓은 화면 ────────────────────────────────────────────────────────── */
+@media (min-width:900px){
+  .sheet{padding:34px 30px 0;}
+  .hero{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:52px;align-items:center;}
+  .hero-photo{border-radius:var(--photo-radius);box-shadow:var(--shadow);}
+  .hero-photo img{aspect-ratio:4/5;object-position:center;}
+  .photo-badge{right:16px;bottom:16px;}
+  .hero-copy{padding:0;}
+  .hero-title .ko{font-size:84px;}
+  .hero-title .en{font-size:50px;}
+  .hero-line{font-size:22px;max-width:31ch;}
+  .hero-open{font-size:15px;}
+  .content{grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);gap:38px;padding:46px 0 0;align-items:start;}
+  .credit{margin-top:48px;}
+}
+@media (max-width:350px){
+  .visit-hours{font-size:18.5px;}
+  .menu-line .ko{font-size:20px;}
+  .menu-price{font-size:22px;}
+  .menu-price.range{font-size:17px;}
+}
+
+/* ── own-look · 초면 (테마별 조정) ───────────────────────────────────── */
+
+.menu-card{border:1px solid var(--line);}
+.visit-card{border-radius:14px;}
+.btn-primary{background:var(--accent);border-color:var(--accent);color:#171A21;}
+.btn-primary small{color:rgba(23,26,33,.72);}
+.btn-primary .ico{color:#171A21;}
+.btn-primary:hover{filter:brightness(1.08);}
+.photo-badge{background:rgba(10,11,15,.7);}
+
+</style>
+</head>
+<body>
+<main>
+  <div class="sheet">
+
+    <!-- ══════════ ① 히어로 — 상호 · 한 줄 소개 ══════════ -->
+    <header class="hero">
+      <figure class="hero-photo">
+        <img src="assets/promo.png" width="895" height="1120" alt="밤의 바 카운터 위 기네스 생맥주 한 잔과 딸기 마스카포네 카나페 한 조각, 따뜻한 램프 불빛. (가상 시안 이미지)">
+        <span class="photo-badge">가상 시안 이미지 (예시)</span>
+      </figure>
+      <div class="hero-copy">
+        <p class="hero-place">서울 성동 성수동2가 · 혼술바</p>
+        <h1 class="hero-title">
+          <span class="ko">초면</span><span class="en">Chomyeon</span>
+        </h1>
+        <p class="hero-line">성덕정21길 2층, 혼자여도 함께여도 좋은 밤. 혼술과 신청곡, 기네스 생맥주가 있는 작은 밤의 자리.</p>
+        <p class="hero-open">2026년 신규 개업한 신상 매장입니다.</p>
+      </div>
+    </header>
+
+    <div class="content">
+
+      <!-- ══════════ ② 대표 메뉴 — 공개 정보 기준 ══════════ -->
+      <section class="menu" aria-labelledby="menu-title">
+        <div class="sec-head">
+          <h2 id="menu-title">대표 메뉴</h2>
+          <span class="en">chomyeon menu</span>
+        </div>
+        <div class="menu-card">
+          <ul class="menu-list">
+            <li class="menu-row">
+              <span class="menu-line"><span class="menu-no">01</span><span class="ko">기네스 생맥주 420ml</span><span class="menu-leader" aria-hidden="true"></span><span class="menu-price">9,000<span class="won">원</span></span></span>
+              <span class="menu-en">Guinness Draught 420ml · Happy Hour</span>
+            </li>
+            <li class="menu-row">
+              <span class="menu-line"><span class="menu-no">02</span><span class="ko">딸기 마스카포네 카나페</span><span class="menu-leader" aria-hidden="true"></span><span class="menu-price">15,000<span class="won">원</span></span></span>
+              <span class="menu-en">Strawberry Mascarpone Canapé</span>
+            </li>
+            <li class="menu-row">
+              <span class="menu-line"><span class="menu-no">03</span><span class="ko">훈제연어 허브치즈 카나페</span><span class="menu-leader" aria-hidden="true"></span><span class="menu-price">16,000<span class="won">원</span></span></span>
+              <span class="menu-en">Smoked Salmon & Herb Cheese Canapé</span>
+            </li>
+          </ul>
+          <p class="menu-note">가상 시안 이미지 (예시) · 정확한 메뉴·가격·영업시간은 사장님 확인 후 반영</p>
+        </div>
+      </section>
+
+      <!-- ══════════ ③ 오시는 길 · 영업 안내 ══════════ -->
+      <section class="visit" aria-labelledby="visit-title">
+        <div class="sec-head">
+          <h2 id="visit-title">오시는 길 · 영업 안내</h2>
+          <span class="en">visit</span>
+        </div>
+
+        <div class="visit-card">
+          <div class="visit-lead">
+            <span class="visit-kicker">open hours</span>
+            <p class="visit-hours">매일 18:00~03:00</p>
+          </div>
+
+          <dl class="info-list">
+            <div class="info-item">
+              <dt>주소</dt>
+              <dd class="addr">서울특별시 성동구 성덕정21길 19, 2층</dd>
+              <dd class="sub">성수동2가 · 지번 성동구 성수동2가 331-79</dd>
+              <dd class="landmark">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>성덕정21길 2층</span>
+              </dd>
+            </div>
+            <div class="info-item">
+              <dt>전화</dt>
+              <dd class="tel">0507-1327-8932</dd>
+              <dd class="sub">네이버 플레이스 공개 번호</dd>
+            </div>
+            <div class="info-item">
+              <dt>매장 안내</dt>
+              <div class="chips"><span class="chip">혼술</span><span class="chip">신청곡</span><span class="chip">기네스 생맥주</span></div>
+            </div>
+          </dl>
+        </div>
+
+        <div class="actions">
+          <a class="btn btn-primary" href="tel:0507-1327-8932">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span class="txt">전화 걸기<small>0507-1327-8932</small></span>
+          </a>
+          <div class="actions-row">
+            <a class="btn" href="https://www.instagram.com/chomyeon.seongsu" target="_blank" rel="noopener">
+              <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              <span class="txt">인스타그램<small>@chomyeon.seongsu</small></span>
+            </a>
+            <a class="btn" href="https://m.place.naver.com/restaurant/3761006665/home" target="_blank" rel="noopener">
+              <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>
+              <span class="txt">네이버 플레이스<small>매장 정보 보기</small></span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </div>
+</main>
+
+<!-- ══════════ ④ 크레딧 배너 ══════════ -->
+<footer class="credit">
+  <p>드림파트너스가 성수동 '초면'의 오픈을 응원하며 무료로 제작한 시안입니다. 사진은 실제 매장 사진이 아닌 가상 시안 이미지 (예시)이며, 정확한 메뉴·가격·영업시간은 사장님 확인 후 반영됩니다.</p>
+</footer>
+</body>
+</html>
