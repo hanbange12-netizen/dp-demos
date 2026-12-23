@@ -1,6 +1,6 @@
 # 드림파트너스 홍보 페이지 아카이브
 
-음식점을 응원하며 드림파트너스가 무료로 제작한 원페이지 홍보 페이지 모음입니다. 총 13곳입니다.
+음식점을 응원하며 드림파트너스가 무료로 제작한 원페이지 홍보 페이지 모음입니다. 총 14곳입니다.
 
 - 사이트: https://hanbange12-netizen.github.io/dp-demos/
 
@@ -23,4 +23,8 @@
 - [오오모찌 · 부산 수영 광안동](oomochi-gwangan/) — https://hanbange12-netizen.github.io/dp-demos/oomochi-gwangan/
 - [강복자 생고기 · 대전 유성 지족동](kangbokja-yuseong/) — https://hanbange12-netizen.github.io/dp-demos/kangbokja-yuseong/
 
-미도·스미미·벨몽 경양식·그로서리 결, 3차 시안 8곳의 대표 이미지는 실제 매장 사진이 아닌 가상 시안 이미지 (예시)이며, 포비(POBi)의 사진은 실제 매장 방문 촬영 사진입니다.
+## 추가 시안
+
+- [더솥 · 강원 강릉 포남동](the-sot-gangneung/) — https://hanbange12-netizen.github.io/dp-demos/the-sot-gangneung/
+
+미도·스미미·벨몽 경양식·그로서리 결, 3차 시안 8곳, 더솥의 대표 이미지는 실제 매장 사진이 아닌 가상 시안 이미지 (예시)이며, 포비(POBi)의 사진은 실제 매장 방문 촬영 사진입니다.
